@@ -1,0 +1,26 @@
+{
+  "name": "pttnotifier",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "autostart": "node src/setup-autostart.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "axios": "^1.15.0",
+    "chokidar": "^5.0.0",
+    "dotenv": "^17.4.2",
+    "fast-xml-parser": "^5.6.0",
+    "luxon": "^3.7.2",
+    "node-cron": "^4.2.1",
+    "node-notifier": "^10.0.1",
+    "open": "^11.0.0",
+    "systray2": "^2.1.4"
+  }
+}
